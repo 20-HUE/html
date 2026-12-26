@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+     #bigdiv{
+           border:solid transparent;border-radius:5px;
+           color: aliceblue;
+           background: radial-gradient(circle at right, rgb(149, 223, 247),rgb(27, 174, 223),rgb(193, 14, 248));
+     }
+     button{
+        background-color:transparent;
+        color: rgb(154, 157, 159);
+        border: solid transparent 1px;
+        border-radius:10px;
+        border-color: rgb(244, 191, 240);
+     }
+     button:hover{
+        background-color: rgb(184, 86, 208);
+     }
+     i{
+        font-size:x-large;
+     }
+     figure{
+        display:flex;
+        flex-direction: row;
+        align-items: center;
+        gap:10px;
+     }
+     #nav{
+        display:flex;
+        gap:60px;
+        list-style-type: none;
+     }
+     #header{
+        display: flex;
+        justify-content: space-between;
+        color: aliceblue;
+     }
+     body{
+        background: radial-gradient(circle at right, rgb(175, 227, 244),rgb(83, 197, 235),rgb(195, 31, 245));
+
+     }
+     #main{
+        width:50%;
+        padding-left:40px;
+        margin-top:40px;
+        color: aliceblue;
+     }
+    </style>
+</head>
+<body>
+    <div id="header">
+        <figure>
+        <i class="bi bi-box"></i><figcaption>NAME</figcaption> 
+        </figure>
+    <ul id="nav"> 
+       <li>Home</li>
+       <li>About</li>
+       <li>Contact</li>
+       <li><button>Sign in</button></li>
+    </ul>
+    </div>
+    <div id="main">
+        <h1>Landing Page</h1>
+        <h2>Creative Design</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+        Sapiente, libero. Mollitia cumque ut voluptatibus officiis natus fuga veritatis repellat,
+         minus rerum illum deleniti amet facilis laborum modi expedita aut optio.</p>
+         <div id="three">
+        <button>Try Now</button>
+        <button style=" margin-left:10px;">Contact us</button>
+         </div>
+    </div>
+    
+</body>
+</html>
