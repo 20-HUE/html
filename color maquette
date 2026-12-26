@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>color maquette</title>
+    <style>
+      #header{
+        border:solid 1px transparent;
+        background: radial-gradient(circle at right, rgb(149, 223, 247),rgb(27, 29, 101));
+        color: antiquewhite;
+      }
+      ul{
+        list-style-type: none;
+        display: flex;
+        justify-content: center;
+        gap:200px;
+        background-color: rgb(18, 23, 100);
+        padding-bottom:10px;
+      }
+      .po{
+        border:solid 1px transparent;
+        color: antiquewhite;
+        background-color: rgb(15, 15, 64);
+        width:15%;
+        border-radius:5px;
+        position: relative;
+        left:490px;
+        top:-9px;
+      }
+      .poo{
+        border:solid 1px transparent;
+        color: antiquewhite;
+        background-color: rgb(15, 15, 64);
+        width:20%;
+        border-radius:5px;
+        position: relative;
+        left:390px;
+        top:-9px;
+      }
+      img{
+        margin-top:18px;
+      }
+      .circle{
+           border: solid 1px;
+           border-radius:50px;
+           width: 40px;
+           height: 40px;
+           background:radial-gradient(circle at right ,rgb(117, 164, 240),rgb(51, 220, 186),rgb(81, 242, 175));
+           
+      }
+    </style>
+</head>
+<body>
+   <main>
+      <div id="header">
+          <h1>Tech Horizon</h1>
+          <p>Le magazine du numérique et de la créativité web</p>
+          <div class="circle"></div>
+          <ul> 
+              <li>Accueil</li>
+              <li>Articles</li>
+              <li>Multimédia</li>
+              <li>Contact</li>
+          </ul>
+      </div>
+        <h1 style="font-size: xx-large;">À la une</h1>
+           <div style="display: flex;">
+           <div style="padding-right:100px;" >
+           <div style="border:solid 1px transparent;background: radial-gradient(circle at right,rgb(140, 80, 166),rgb(221, 162, 66),rgb(136, 67, 165));padding-bottom:40px;">
+            <p class="po">Design CSS</p>
+           </div> 
+            <p style="color:rgb(186, 180, 180);">Illustration : couleurs et lumière</p>
+            <h1 >Créer des interfaces modernes</h1>
+            <div style="border:solid 1px transparent;display: flex;gap:10px;border-radius:5px;">
+            <img src="https://cdn.esahubble.org/archives/images/screen/heic1608a.jpg" alt="not found" width="30px" height="30px">
+             <p>Le CSS3 transforme une page web en
+               expé rience visuelle. Découvrez les dégradés
+               de couleurs et les effets d’arrière-plan</p>
+            </div>
+            </div> 
+            <div>
+             <div style="border:solid 1px transparent;background: radial-gradient(circle at right,rgb(232, 162, 82),rgb(51, 222, 245),rgb(213, 240, 62));padding-bottom:43px;">
+                <p class="poo">Développement</p>
+             </div>
+              <p style="color:rgb(186, 180, 180);">Illustration : couleurs et lumière</p>  
+               <h1>Organiser une page HTML5</h1>
+              <div style="border:solid 1px transparent;padding-left:10px;border-radius:5px;">   
+              <p>Utilisez les balises sémantiques et Flexbox pour
+                concevoir des mises en page claires et adaptables</p>
+             </div>
+            </div>
+            </div>
+            <h1 style="font-size: xx-large;">Espace multimédia</h1>
+            <div style="display: flex;gap: 460px;">
+               <div id="b1">
+               <h1>Podcast numérique</h1>
+                <p style="color:rgb(223, 216, 216);">Les nouveautés du développement web</p>
+                <audio style="background-color: rgb(6, 6, 55);padding-top:25px;" src="alex-morgan-audio-library-591312.mp3" controls type="audio/mp3"></audio>
+               <p style="color:rgb(223, 216, 216);">Introduction aux dégradés CSS3</p>
+              </div>
+           <div id="b2">
+               <h1>Podcast numérique</h1>
+               <p style="color:rgb(223, 216, 216);">Les nouveautés du développement web</p>
+                <audio style="padding-top:50px;" src="alex-morgan-audio-library-591312.mp3" controls type="audio/mp3"></audio>
+               <p style="color:rgb(223, 216, 216);">Introduction aux dégradés CSS3</p>
+              </div>
+            </div>
+            <div style="display: flex;border:none;gap:800px;color: antiquewhite;background-color: rgb(9, 9, 67);">
+              <p>© Tech Horizon</p>
+              <p>contact@tech-hrizon.example</p>
+            </div>
+   </main>
+</body>
+</html>
