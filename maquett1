@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #one{
+            border:solid rgb(18, 10, 67);
+            background-color: rgb(18, 10, 67);
+            color: aliceblue;
+            border-radius: 10px;
+            display: flex;
+            flex-direction:left;
+            justify-content: space-between;
+            list-style-type: none;
+        }
+        #h1{
+            display: flex;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+    <div style="border:solid rgb(239, 235, 235);border-radius: 10px; background-color: rgb(239, 235, 235);box-shadow: 5px 5px 5px 3px rgb(18, 10, 67);padding: 10px;">
+        <div id="one">
+            <h1>Studio Web</h1>
+            <li>Accueil</li>
+            <li>Ateliers</li>
+            <li>Contact</li>
+        </div>
+        <div id="h1">
+            <h1>Nos ateliers</h1>
+        </div >
+        <div style="display: flex; justify-content: space-between;">
+          <div style="border: solid rgb(212, 241, 212);border-radius: 10px; background-color:  rgb(212, 241, 212);padding: 10px;justify-content:center;">
+             <h1 >HTML</h1>
+             <p>Structure une page</p>
+          </div>
+          <div style="border: solid rgb(195, 220, 248);border-radius: 10px; background-color:  rgb(195, 220, 248);padding: 10px;justify-content:center;"> 
+             <h1>CSS</h1>
+             <p>Styliser une interface</p>
+          </div>
+        <div style="border: solid rgb(247, 233, 206);border-radius: 10px; background-color:  rgb(247, 233, 206); padding: 10px;justify-content:center;">
+            <h1>Flexbox</h1>
+            <p>aligner les elements </p>
+        </div>
+        </div>
+    </div>
+</body>
+</html>
