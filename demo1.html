@@ -4,8 +4,99 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        #i{
+            border:1px solid rgb(149, 140, 232);
+            border-radius:20px;
+            background: linear-gradient(to bottom right,rgb(114, 106, 227),transparent);   
+        }
+    </style>
 </head>
 <body>
-    
+   <form action="iman" method="get" id="i">
+    <fieldset style="border-radius:10px;">
+       <legend>information</legend> 
+       <table >
+        <tr>
+            <td><label for="civilete">civilete</label></td>
+            <td><input type="radio" name="civilete">M.r
+                <input type="radio" name="civilete">Mm
+                <input type="radio" name="civilete">xx</td>
+        </tr>
+        <tr>
+        <td><label >name:</label></td>
+        <td><input type="text" required></td> 
+        </tr>
+        <tr>
+        <td><label >last name:</label></td>
+        <td><input type="text" required></td> 
+        </tr>
+         <datalist >
+            <option value="Chrome"></option>
+            <option value="firefox"></option>
+            <option value="Edge"></option>
+         </datalist>
+        <tr>
+        <td>  <label for="age">Age :</label></td>
+        <td>
+           <input type="number" name="age" min="18" max="100" step="1" required>
+        </td>
+        </tr>
+        <tr>
+        <td><label for="adress">adress:</label></td>
+        <td><input type="text" required></td> 
+        </tr>
+        <tr>
+        <td><label for="Email">Email:</label></td>
+        <td><input type="text"  required placeholder="*****@***.***"></td> 
+        </tr>
+      <tr>
+           <td> <label for="ville">ville:</label></td>
+           <td>
+           <input type="text" id="ville" name="ville" list="villes" size="40" required style="width:100px;"> 
+            <datalist id="villes">
+            <option value="Agadir"></option>
+            <option value="chefchaun"></option>
+            <option value="Essaouira"></option>
+            <option value="Rabat"></option>
+            <option value="Fes"></option>
+            </datalist>
+            </td>
+      </tr>
+          <tr>
+                <td><label for="pays">Pays</label></td>
+                <td><select name="pays" id="pays">
+                     <option value="Maroc">Maroc</option>
+                     <option value="Italie">Italie</option>
+                     <option value="Rooma">Rooma</option>
+                     <option value="US">US</option>
+                     <option value="Katar">Katar</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td> <label for="Platforme">Platforme</label></td>
+                <td><input type="checkbox" name="Platforme">Wndows
+                    <input type="checkbox" name="Platforme">Macintoch
+                    <input type="checkbox" name="Platforme">Unix
+                </td>
+            </tr>
+            <tr>
+                <td><label for="Application" >Application</label></td>
+                <td><select name="app" id="app">
+                    <option value="burotique">burotique</option>
+                      <option value="SGBD">SGBD</option>
+                        <option value="DAO">DAO</option>
+                          <option value="Internette">Internette</option>
+                            <option value="Statistique">Statistique</option>
+                </select></td>
+
+            </tr>
+       </table>
+    </fieldset>
+     <div style="display: flex;justify-content: center;">
+        <button style="width:70%;">soumettre sornulair</button>
+        <button style="width:25%;">effacer</button>
+     </div>
+   </form>
 </body>
 </html>

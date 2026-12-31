@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #header{
+           border:4px solid rgb(108, 174, 227);
+           border-radius: 10px;
+           width: 50%;
+        }
+        span{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <div id="header"></div>
+    <div style="border:solid 1px;border-radius:10px;width:50%;">
+        
+        <h1 style="color: rgb(58, 151, 227);font-size: x-large;">Inscription a une formation</h1>
+        <p style="color: rgb(206, 203, 203);">Renseignez vos informations personnelles</p>
+        <div id="-1" style="display: flex;">
+            <form action="inscription">
+                <fieldset>
+                <table>
+                    <tr>
+                        <td><label for="Nom*"> Nom <span>*</span></label>
+                        <input type="text" name="Nom*" placeholder="EX.Boukrim" required pattern="[A-Za-z]{2,25}"></td>
+                        <td><label for="Prenom*">Prenom <span>*</span></label>
+                        <input type="text" name="Prenom*" placeholder="Ex.lina" required pattern="[A-Za-z]"></td>
+                    </tr>
+                    <tr>     
+                        <td><label for="Code stagaire*">Code stagaire <span>*</span></label>
+                        <input type="text" name="Code stagaire*" placeholder="Ex.ST2027" required pattern="(ST)\d{4}"></td>
+                        <td><label for="Telephone*">Telephone <span>*</span></label>
+                       <input type="text" name="Telephone*" placeholder="00-00-00-00-00" required pattern="(06)/(07)"></td>
+                    </tr>
+                    
+                    <tr>
+                        <td><label for="Adresse e-mail*">Adresse e-mail <span>*</span></label>
+                       <input type="email" name="Adresse e-mail*" placeholder="Ex.lina@mail.com" required></td>
+                        <td><label for="Filiere*">Filiere <span>*</span></label>
+                         <select name="filiere" id="hu" required>
+                            <option value="choi">choisir...</option>
+                            <option value="Developpment digital">Developpment digital</option>
+                            <option value="Infrastructure digital">Infrastructure digital</option>
+                            <option value="Gestion">Gestion</option>
+                            </select>
+                        </td></datalist>
+                    </tr>
+                    <tr>
+                        <td>
+                        <button style="border-radius:5px;border: solid blue;background-color:rgb(50, 50, 243);color: aliceblue;"><a href="exempl2.html">c'inscreer</a></button>
+                        <button>Reinitialiser</button>
+                        <p style="color: rgb(224, 220, 220);position: relative;
+                        top: -33px;
+                        right: -390px;">*Charnps obligatoires</p>
+                        </td>
+                    </tr>
+                </table>
+                </fieldset>
+            </form>
+        </div> 
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .header{
+            width:50%;
+            margin: auto;
+            border:solid transparent;
+            background:radial-gradient(circle at right,rgb(107, 230, 107),rgb(223, 223, 226));
+            border-radius:10px;
+        }
+    </style>
+</head>
+<body>
+   <div class="header">
+    <div style="border:solid 5px green;border-radius:10px;"></div>
+    <h1 style="font-size: x-large;color:green;">Reserver un sejour</h1>
+    <p style="color: rgb(183, 179, 179);">Completez les informations de votre reservation.</p>
+    <table>
+        <tr>
+            <td>
+            <figure>
+                <figcaption>Reference client <span>*</span></figcaption>
+                <input type="text" name="rfc" placeholder="Ex.CL482" required>
+            </figure>
+            </td>
+            <td>
+            <figure>
+                <figcaption>Telephone <span>*</span> </figcaption>
+                <input type="text" name="hgu" placeholder="Ex.+212 00-000-000" required>
+            </figure>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <figure>
+                <figcaption>Date d'arrivee <span>*</span></figcaption>
+                <input type="text" name="rfc" placeholder="jj/mm/aaaa" required>
+                </figure>
+            </td>
+            <td>
+                <figure>
+                <figcaption>Nombre de personnes <span>*</span> </figcaption>
+                <select name="Nb p" id="##" required>
+                    <option value="1personne">1personne</option>
+                    <option value="2personnes">2personnes</option>
+                    <option value="3personnes">3personnes</option>
+                    <option value="4personnes">4personnes</option>
+                </select>
+                </figure>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <figure>
+                <figcaption>Code promotionnel <span>*</span></figcaption>
+                <input type="text" name="rfc" placeholder="Ex.PROMO25" required>
+                </figure>
+             </td>
+             <td>
+                <figure>
+                <figcaption>Type de chambre <span>*</span> </figcaption>
+                <select name="hgu" id="##" required>
+                    <option value="Simple">Simple</option>
+                    <option value="Double">Double</option>
+                    <option value="Suite">Suite</option>
+                </select>
+                </figure>
+            </td>
+        </tr> 
+        <tr>
+            <td>
+            <button style="border: solid green;background-color:green;color: aliceblue;border-radius:5px;">Reserver</button>
+            <button>Reinitialiser</button>
+            </td>
+            <td><p class="p" style="color:rgb(185, 180, 180);">*Champs obligatoires</p></td>
+        </tr>
+    </table>
+   </div>
+</body>
+</html>
